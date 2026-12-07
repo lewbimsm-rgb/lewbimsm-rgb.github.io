@@ -586,3 +586,11 @@ body.deco-wall .post{margin-top:18px;margin-bottom:28px}
 body.deco-wall .reading-layout{padding-top:8px;margin-top:18px;margin-bottom:28px}
 body.deco-wall :is(.hero p,.section-heading>p,.mag-big p,.mag-by,.latest-section .eyebrow,.section-heading .eyebrow,.page-header p,.article-header p){text-shadow:0 0 5px #faf9f6,0 0 10px #faf9f6,0 0 16px #faf9f6}
 @media(max-width:760px){body.deco-wall .post,body.deco-wall .reading-layout{border-radius:0;margin-top:0}}
+
+/* 2026-12-07 review: (1) the paper sheet on plain pages needs room around the words; (2) journal cards get a white
+   backing so their small text is not sitting on the pattern */
+body.deco-wall .page-layout>.reading-layout{padding:22px min(28px,4vw) 26px;margin-inline:calc(-1*min(28px,4vw))}
+body.deco-wall .article-card{background:#fff;border:1px solid var(--edge);border-radius:14px;padding:10px 10px 18px}
+body.deco-wall .article-card>:not(.article-image){padding-inline:8px}
+body.deco-wall :is(.page-intro p,.helper-text){text-shadow:0 0 5px #faf9f6,0 0 10px #faf9f6,0 0 16px #faf9f6}
+body.deco-wall .filter-bar a:not(.selected){background:#fff}
