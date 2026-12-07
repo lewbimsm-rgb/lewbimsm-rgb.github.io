@@ -578,3 +578,11 @@ body.deco-sides{background:#f6f8fb url('/assets/deco/damask-leaf.svg') center 0/
 
 /* a wide picture set to "Large" fills the column, so pictures one after another line up (2026-11-24) */
 :is(.article-body,.reading-layout) figure.pic-full.is-wide img{width:100%}
+
+/* 2026-12-07: wallpaper made stronger (Lewis: "not really visible"), so long reading sits on a sheet of paper and
+   small grey lines that sit straight on the pattern get a paper-coloured glow behind the letters */
+body.deco-wall .post,body.deco-wall .reading-layout{background:rgba(250,249,246,.95);border-radius:18px;box-shadow:0 0 0 1px rgba(23,45,80,.06)}
+body.deco-wall .post{margin-top:18px;margin-bottom:28px}
+body.deco-wall .reading-layout{padding-top:8px;margin-top:18px;margin-bottom:28px}
+body.deco-wall :is(.hero p,.section-heading>p,.mag-big p,.mag-by,.latest-section .eyebrow,.section-heading .eyebrow,.page-header p,.article-header p){text-shadow:0 0 5px #faf9f6,0 0 10px #faf9f6,0 0 16px #faf9f6}
+@media(max-width:760px){body.deco-wall .post,body.deco-wall .reading-layout{border-radius:0;margin-top:0}}
