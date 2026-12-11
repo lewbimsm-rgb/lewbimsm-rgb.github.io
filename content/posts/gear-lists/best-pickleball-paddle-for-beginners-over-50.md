@@ -6,7 +6,7 @@ date: 2026-12-06
 category: "Gear Reviews"
 image: "/images/photos/judy/judy-hitting-ball.jpg"
 image_alt: "Judy meeting a yellow ball out in front with the best pickleball paddle for beginners over 50: a light, wide one"
-image_focus: "42% 23%"
+image_focus: "50% 32%"
 keyphrase: "best pickleball paddle for beginners over 50"
 affiliate: true
 draft: false

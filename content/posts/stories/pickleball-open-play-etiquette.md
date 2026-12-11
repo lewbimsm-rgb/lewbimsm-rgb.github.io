@@ -4,9 +4,10 @@ seo_title: "Pickleball Open Play Etiquette: The Unwritten Rules"
 description: "Pickleball open play etiquette in plain words: how the paddle rack works, who calls the lines, what to do about a stray ball, and how to be the new one."
 date: 2026-11-28
 category: "Beginner Guides"
-image: "/images/photos/judy/judy-fence-with-bag.jpg"
-image_alt: "Pickleball open play etiquette starts at the fence: Judy waiting with her bag and paddle while a game finishes behind her"
-image_focus: "51% 13%"
+image: "/images/photos/stock/paddle-stacking-rack-and-sign.jpg"
+image_alt: "Pickleball open play etiquette starts at the paddle rack: a rack and a Paddle Stacking sign on the fence beside the courts"
+image_focus: "8% 55%"
+image_credit: "Photo: [GA Kevin](https://commons.wikimedia.org/wiki/File:Harry_B._Anderson_Tennis_Center_-_Pickleball_Paddle_Stacking_(West).jpg) via Wikimedia Commons (CC0, public domain)"
 keyphrase: "pickleball open play etiquette"
 affiliate: false
 draft: false
