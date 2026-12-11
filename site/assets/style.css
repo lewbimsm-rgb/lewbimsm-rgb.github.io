@@ -594,3 +594,21 @@ body.deco-wall .article-card{background:#fff;border:1px solid var(--edge);border
 body.deco-wall .article-card>:not(.article-image){padding-inline:8px}
 body.deco-wall :is(.page-intro p,.helper-text){text-shadow:0 0 5px #faf9f6,0 0 10px #faf9f6,0 0 16px #faf9f6}
 body.deco-wall .filter-bar a:not(.selected){background:#fff}
+
+/* 2026-12-10: softer versions of the wallpaper by section (Mom: "some more minimal ones, some variations that go
+   throughout the website but with the similar theme"; Lewis: "some with some empty spaces"). All cut from the same
+   museum pattern by tools/make_damask_variants.py. Which section wears which = config.json page_background_variants
+   (delete that line and every page goes back to the full wall). Home + journal keep the full wall (dv-wall).
+     dv-edges = the wall down both sides, empty paper through the middle (phones: a band at the top that fades out)
+     dv-bloom = one flower at a time with open paper between      dv-line = the wall drawn as a fine outline
+     dv-sprig = small daisy clusters far apart, mostly empty paper */
+body.deco-wall.dv-edges{background-image:linear-gradient(90deg,rgba(250,249,246,0) 0,rgba(250,249,246,0) 3%,#faf9f6 21%,#faf9f6 79%,rgba(250,249,246,0) 97%,rgba(250,249,246,0) 100%),url('/assets/deco/damask-leaf-pale.svg');background-size:100% 100%,520px auto;background-repeat:no-repeat,repeat}
+body.deco-wall.dv-bloom{background-image:url('/assets/deco/damask-bloom.svg');background-size:772px auto;background-position:center 46px}
+body.deco-wall.dv-line{background-image:url('/assets/deco/damask-line.svg')}
+body.deco-wall.dv-sprig{background-image:url('/assets/deco/damask-sprig.svg');background-size:465px auto;background-position:center 30px}
+@media(max-width:760px){
+  body.deco-wall.dv-edges{background-image:linear-gradient(180deg,rgba(250,249,246,0) 0,rgba(250,249,246,0) 150px,#faf9f6 520px),url('/assets/deco/damask-leaf-pale.svg');background-size:100% 100%,330px auto}
+  body.deco-wall.dv-bloom{background-size:490px auto}
+  body.deco-wall.dv-sprig{background-size:300px auto}
+}
+@media print{body.deco-wall{background-image:none}}

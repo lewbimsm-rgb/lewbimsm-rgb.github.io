@@ -4,8 +4,9 @@ seo_title: "Pickleball Rules for Beginners: Serve, Score and the Kitchen"
 description: "Pickleball rules for beginners in plain words: the serve, the two-bounce rule, the kitchen, how to call a doubles score, and the faults that end a rally."
 date: 2026-10-04
 category: "Beginner Guides"
-image: "/images/photos/hostinger/dink.jpg"
-image_alt: "A paddle reaching for a soft shot at the kitchen line"
+image: "/images/photos/stock/mckey-park-pickleball-courts.jpg"
+image_alt: "Outdoor pickleball courts with the kitchen line, centre line and baselines painted in white"
+image_credit: "Photo: [Michael Rivera](https://commons.wikimedia.org/wiki/File:McKey_Park_pickleball_courts.jpg) via Wikimedia Commons (CC BY 4.0, [license](https://creativecommons.org/licenses/by/4.0))"
 keyphrase: "pickleball rules for beginners"
 affiliate: true
 draft: false

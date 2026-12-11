@@ -33,7 +33,8 @@ OUT = os.path.join(HERE, "docs")
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 
 env = Environment(loader=FileSystemLoader(os.path.join(HERE, "templates")), autoescape=select_autoescape(["html"]))
-env.globals.update(deco_n=lambda url: 1 + (sum(ord(ch) for ch in str(url)) % 4), site=CFG, now=datetime.datetime.now(), asset_v=datetime.datetime.now().strftime('%Y%m%d%H%M'))
+DECO_VARIANT = {}   # page address -> which version of the wallpaper it wears (filled in build(); see config page_background_variants)
+env.globals.update(deco_variant=lambda url: DECO_VARIANT.get(str(url), 'wall'), deco_n=lambda url: 1 + (sum(ord(ch) for ch in str(url)) % 4), site=CFG, now=datetime.datetime.now(), asset_v=datetime.datetime.now().strftime('%Y%m%d%H%M'))
 
 MD = markdown.Markdown(extensions=["extra", "toc", "smarty", "sane_lists", "attr_list"], extension_configs={"toc": {"toc_depth": "2-3"}})
 
@@ -288,6 +289,15 @@ def build():
     for name, c in CFG["categories"].items():
         cats.append(dict(name=name, slug=c["slug"], url="/category/%s/" % c["slug"], blurb=c["blurb"], kicker=c.get("kicker", ""), label=c.get("label", ""), posts=[p for p in posts if p["category"] == name]))
     ctx = dict(posts=posts, pages=pages, cats=cats)
+    # softer versions of the wallpaper by section (Mom 12/7, Lewis 12/10). Home + journal keep the full wall.
+    dv = CFG.get("page_background_variants") or {}
+    DECO_VARIANT.clear()
+    for c in cats:
+        if dv.get(c["slug"]): DECO_VARIANT[c["url"]] = dv[c["slug"]]
+    for p in posts:
+        if dv.get(p["category_slug"]): DECO_VARIANT[p["url"]] = dv[p["category_slug"]]
+    for pg in pages:
+        if dv.get("pages"): DECO_VARIANT[pg["url"]] = dv["pages"]
 
     featured = posts[0] if posts else None   # the newest post leads the home page (Lewis 10/21: the blog is the main thing)
     write("index.html", env.get_template("home.html").render(featured=featured, latest=posts[:7], page_url="/", **ctx))

@@ -5,8 +5,9 @@ description: "Ten pickleball accessories that fix the small, repeated annoyances
 date: 2026-10-09
 updated: 2026-10-22
 category: Gear Reviews
-image: "/images/photos/hostinger/balls.jpg"
-image_alt: "Yellow and orange pickleballs and paddles on a blue court"
+image: "/images/photos/stock/pickleball-three-paddles1.jpg"
+image_alt: "Three pickleball paddles in mesh carry covers hanging on a shop wall, with pink balls beside them"
+image_credit: "Photo: [Valenzuela400](https://commons.wikimedia.org/wiki/File:Pickleball_three_paddles1.jpg) via Wikimedia Commons (CC BY-SA 4.0, [license](https://creativecommons.org/licenses/by-sa/4.0))"
 keyphrase: pickleball accessories
 affiliate: true
 draft: false
